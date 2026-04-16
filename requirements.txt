@@ -1,0 +1,2 @@
+# No external libraries required (uses built-in Python modules)
+requests

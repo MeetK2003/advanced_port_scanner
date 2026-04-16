@@ -1,0 +1,16 @@
+{
+    "target": "scanme.nmap.org",
+    "scan_time": "2026-04-15 10:45:13.455289",
+    "open_ports": [
+        {
+            "port": 22,
+            "service": "SSH",
+            "banner": ""
+        },
+        {
+            "port": 80,
+            "service": "HTTP",
+            "banner": "HTTP/1.1 200 OK\r"
+        }
+    ]
+}
